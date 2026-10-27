@@ -2,8 +2,6 @@
 
 **Hey, I'm Yuxuan 🌸**  
 
-**A trans girl🏳️‍⚧️🍥**  
-
 I love **coding**, **AI**,  
 and **writing stories** about the world I dream of🤓  
 
